@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "銘柄ピックアップ自動ポストくん",
+  "version": "2.0.0",
+  "description": "SBIのスクリーニングCSVとSymbolStatsをClaudeプロジェクトに自動ポストする拡張機能です。",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "alarms",
+    "clipboardWrite",
+    "windows",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://graph.sbisec.co.jp/*",
+    "https://*.sbisec.co.jp/*",
+    "https://docs.google.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://claude.ai/*"
+  ],
+  "action": {
+    "default_title": "銘柄ピックアップ実行",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
